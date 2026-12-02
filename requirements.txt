@@ -1,0 +1,5 @@
+# MALTA2/study/macro の Python スクリプトに必要なパッケージ (Python 3.8 以上)
+# 入れ方: python3 -m pip install --user -r requirements.txt   (詳しくは README.md)
+numpy>=1.20
+uproot>=4.0
+matplotlib>=3.3
